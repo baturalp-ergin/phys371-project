@@ -59,9 +59,10 @@ specification of a stage for its run lengths before starting.
 
 ## Things the specifications mention that are not in this repository
 
-- The project-rules file, the work log (`AI_LOG`) and the `-- Plain Codes/txt/` plain-text copies of the
+- The project-rules file and the `-- Plain Codes/txt/` plain-text copies of the
   programs are mentioned in several specs and code comments. They are not part of this repository; the
   `.py` and `.c` originals are.
+- The development log is included as `AI_LOG.md` (repository root).
 - Published PDFs (the paper and other references) are not included.
 - Scripts that overlay results on figures of the published papers (for example in stages 2, 8, 9, 11)
   expect the reference images in `Ref Figures/`. Those publisher images are not included; only the

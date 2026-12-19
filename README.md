@@ -19,6 +19,7 @@ exact small N, drive protocols), and extensions (error budget, physics extension
 | `-- Plain Codes/` | Compact versions of the main programs: `tasep1.c`, `tasep1_shock.c`, `tasep2.c` (BKL kinetic Monte Carlo), `tasep1_exact.py`, `tasep2_exact.py` (exact solvers), `fig_1species.py`, `fig_2species.py` |
 | `Mersenne Twister/` | MT19937 random number generator (Matsumoto & Nishimura) with its original licence header |
 | `docs/REPRODUCE.md` | Reproduction guide: environment, build order, commands per stage |
+| `AI_LOG.md` | Development log of the AI-assisted work (dates, tasks, files, how each step was verified) |
 | `BKL_METHOD.md` | Description of the rejection-free (BKL) algorithm used |
 
 A stage-by-stage guide with commands, run order and dependencies is in [`docs/REPRODUCE.md`](docs/REPRODUCE.md).
