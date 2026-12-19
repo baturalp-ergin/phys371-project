@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Two-species TASEP: exact solvers and rejection-free (BKL) Monte Carlo"
+authors:
+  - name: "Baturalp Ergin"
+license: MIT
+repository-code: "https://github.com/baturalp-ergin/phys371-project"
+references:
+  - type: article
+    title: "Dynamical phase transitions in totally asymmetric simple exclusion processes with two types of particles under periodically driven boundary conditions"
+    authors:
+      - family-names: "Yeşil"
+        given-names: "Ayşe Ferhan"
+      - family-names: "Yalabik"
+        given-names: "M. Cemal"
+    journal: "Physical Review E"
+    volume: 93
+    start: "012123"
+    year: 2016

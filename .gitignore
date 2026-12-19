@@ -1,0 +1,12 @@
+# build products
+*.exe
+*.o
+*.obj
+__pycache__/
+*.pyc
+# generated data: ignore everything under data/ except the test reports
+data/*
+!data/test_report*.md
+# CSVs are generated, except the digitised published curves used for comparison
+*.csv
+!**/Ref Figures/*_digitized.csv
