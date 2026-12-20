@@ -52,6 +52,8 @@ Run times are quoted only where a spec or test report states them; otherwise "no
 | 22) Two Species Appendix | second RNG, BKL vs naive, Langmuir kinetics | `appendix.py`, `exact_lk.py`, `rng_alt.c`, `tasep2_lk.c`, `build.bat`, tests, figures | `build.bat`; `py -3.12 test_appendix.py [core]`; `fig_appendix.py` | `core` = Z1–Z5, no KMC data |
 | 23) Two Species MUTACO | inverse problem | `mutaco23.py`, `test_mutaco.py`, `fig_mutaco.py` | `python test_mutaco.py`; `python fig_mutaco.py` | plain NumPy; any Python 3 with NumPy. The scripts name a local virtual environment that is not included |
 | 24) Two Species Delta-beta Transition | where the shock-speed estimators split | `transition.py`, `test_transition.py`, `fig_transition.py` | `py -3.12 transition.py analyse`, `transition.py old`; `py -3.12 test_transition.py` (about 10 s); `py -3.12 fig_transition.py` | needs its own run files (see spec) |
+| 25) Two Species MUTACO Hysteresis | MUTACO on hysteresis-loop areas (exact N = 5, KMC N = 100, drive design) | `mutaco25.py`, `analyze25.py`, `analyze25_p2b.py` | `mutaco25.py tests`, `mutaco25.py p1|p2|p2b|p3 <target>`, then `analyze25.py` (needs the MUTACO package in its own environment) | needs stage 6 `tasep2.exe` and stage 23 adapter |
+| 26) Two Species MUTACO Extensions | Cramer-Rao information pilots and condition choice with MUTACO | `ext26.py`, `cond26.py` | `ext26.py` (uses stage 25 simulators) | needs the MUTACO package and stage 25 |
 
 The specifications (`*_2SPECIES.md`, `*_FIGURES.md`) in each stage folder describe the runs and tests in
 detail; `data/test_report*.md` records the original results. Full reruns take hours; check the

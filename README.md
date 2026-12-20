@@ -15,7 +15,7 @@ exact small N, drive protocols), and extensions (error budget, physics extension
 
 | Folder | Content |
 |---|---|
-| `1)` … `24)` | One folder per stage: specification (`*_2SPECIES.md` etc.), analysis code, `test_*.py`, `fig_*.py`, `figures/` (reference outputs), `data/test_report*.md` |
+| `1)` … `26)` | One folder per stage: specification (`*_2SPECIES.md` etc.), analysis code, `test_*.py`, `fig_*.py`, `figures/` (reference outputs), `data/test_report*.md` |
 | `-- Plain Codes/` | Compact versions of the main programs: `tasep1.c`, `tasep1_shock.c`, `tasep2.c` (BKL kinetic Monte Carlo), `tasep1_exact.py`, `tasep2_exact.py` (exact solvers), `fig_1species.py`, `fig_2species.py` |
 | `Mersenne Twister/` | MT19937 random number generator (Matsumoto & Nishimura) with its original licence header |
 | `docs/REPRODUCE.md` | Reproduction guide: environment, build order, commands per stage |
